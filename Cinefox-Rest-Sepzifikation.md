@@ -1,5 +1,11 @@
 ## Cinefox Rest-Spezifikation (W.I.P.)
 
+Identifizieren der Ressourcen
+
+ Aus den ersten Überlegungen sind zwei Ressourcen hervorgegangen, welche von unserem Webservice zur Verfügung gestellt werden müssen. Zum einen eine Kollektion an Filmen, welche über eine Listenressource „filme“ modelliert wird und zum anderen eine Kollektion an Kinos, welche über eine Listenressource „kinos“ modelliert wird. 
+Die Auflistung aller Ressourcen-Objekte einer Listenressource sind über get adressierbar.
+Einzelne Ressourcen-Objekte sind anhand einer ID aus ihrer respektiven Listenressource unique identifizierbar und können mit dem entsprechenden Parameter direkt angesprochen werden. Hinzu kam dann Listenressource „Spielplaene“, welche die Möglichkeit gibt „Verbindungen“ zwischen Kinos und Filme zu schaffen und sie bestimmten Tagen und Tageszeitpunkten innerhalb einer Kalenderwoche zuzuordnen. Ein Spielplan-Objekt referenziert jeweils ein Filmobjekt und ein Kinoobjekt aus den angelegten Ressourcen.
+
 |  Ressource  |  Methode  |  Semantik  |  content-type (req)  |  content-type (res)  |
 |-------------|-----------|------------|----------------------|----------------------|
 |  filme      |  POST  | Anlegen eines Filmes (in der Listenresource) |  application/json  |  text/plain  |
