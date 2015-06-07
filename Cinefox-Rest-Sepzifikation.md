@@ -6,7 +6,7 @@
 Die Auflistung aller Ressourcen-Objekte einer Listenressource sind über get adressierbar.
 Einzelne Ressourcen-Objekte sind anhand einer ID aus ihrer respektiven Listenressource unique identifizierbar und können mit dem entsprechenden Parameter direkt angesprochen werden. Hinzu kam dann Listenressource „Spielplaene“, welche die Möglichkeit gibt „Verbindungen“ zwischen Kinos und Filme zu schaffen und sie bestimmten Tagen und Tageszeitpunkten innerhalb einer Kalenderwoche zuzuordnen. Ein Spielplan-Objekt referenziert jeweils ein Filmobjekt und ein Kinoobjekt aus den angelegten Ressourcen.
 
-REST-Spezifikation
+**REST-Spezifikation**
 
 |  Ressource  |  Methode  |  Semantik  |  content-type (req)  |  content-type (res)  |
 |-------------|-----------|------------|----------------------|----------------------|
