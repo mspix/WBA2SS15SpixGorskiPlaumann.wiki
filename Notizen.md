@@ -74,7 +74,11 @@ Nice to have: Umfragefunktion zu den Post-its
 **Tutorial links:**
 
 http://codeforgeek.com/2014/06/express-nodejs-tutorial/
+
 https://netzleben.com/2013/12/node-js-eine-einfuehrung-fuer-anfaenger-teil1/
+
 http://netzleben.com/2014/08/node-js-eine-einfuehrung-fuer-anfaenger-teil-2/
+
 http://nodeguide.com/beginner.html
+
 http://cwbuecheler.com/web/tutorials/2014/restful-web-app-node-express-mongodb/
