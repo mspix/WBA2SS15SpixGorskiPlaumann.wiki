@@ -27,3 +27,54 @@ _=> Satzweise (50 Ergebnisse pro Seite)?_
 
 Alphabetische Ordnung oder zeitliche Abfolge (neuesten zuerst) 
 _=> Implementierung einer Sortierfunktion_
+
+#### Anfängliche Notizen
+
+Liste verfügbarer Filme (JSON-Datei) (Menge der Ressource als Ressource)
+/filme/
+
+Kinoeigenschaften:
+- Name
+- Adresse (Entfernung anzeigen?)				
+- Anzahl, Größe und Ausstattung der Kinosäle
+- Snack-Angebot						
+- Filmangebot und deren Spielzeiten				
+- Öffnungszeiten						
+- Parkplätze							
+- Bewertung							
+- Reservierungshotline						
+
+Filmeigenschaften:
+- Titel
+- Erscheinungsdatum
+- Genre
+- Regie
+- Bewertung/IMDB-Link
+- Trailer
+- Thumbnail
+- Filmbeschreibung
+- Dauer
+- Spielzeit
+- Spielwoche
+
+Post-it: 
+- User
+- Film 
+- Datum/Zeit/Dauer (evtl Verweis auf Film Ressource) 
+- Bewertung
+- evtl. Kommentar	
+
+Idee: 	“Post-it” zum Festhalten von möglich Kombination 
+Favouriten Sternchen 
+zusätzlich Kommentare möglich 
+
+Nice to have: Umfragefunktion zu den Post-its
+
+
+**Tutorial links:**
+
+http://codeforgeek.com/2014/06/express-nodejs-tutorial/
+https://netzleben.com/2013/12/node-js-eine-einfuehrung-fuer-anfaenger-teil1/
+http://netzleben.com/2014/08/node-js-eine-einfuehrung-fuer-anfaenger-teil-2/
+http://nodeguide.com/beginner.html
+http://cwbuecheler.com/web/tutorials/2014/restful-web-app-node-express-mongodb/
