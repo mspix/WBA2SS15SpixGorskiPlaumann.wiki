@@ -3,7 +3,7 @@ Für die zu implementierenden Queries im Folgenden eine nähere Auswahl zu den m
 - Kinobezeichnung
 - Ort
 - Kinotag
-- Öffnungszeiten (Bsp.: Vielleicht möchten die Endnutzer vor Ort und spontan entscheiden, in welchen Film sie gehen)
+- Öffnungszeiten (_Bsp.: Vielleicht möchten die Endnutzer vor Ort und spontan entscheiden, in welchen Film sie gehen_)
 - Filmtitel
 - Filmbewertung
 - Filmdauer
