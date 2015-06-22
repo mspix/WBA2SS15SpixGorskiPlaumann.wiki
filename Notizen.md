@@ -9,14 +9,13 @@
 
 
 **Problemstellungen:**
-Ressourcen miteinander verlinken
-Wie Queries behandeln bei Verschachtelungen innerhalb der Eigenschaften einer 
-Ressource
+- Ressourcen miteinander verlinken => Referenzen in den JSON-Objekten nutzen, um nach Abruf des Objekts aus der Datenbank, das Objekt anderen Objekten zuordnen zu können.
+- Wie Queries behandeln bei Verschachtelungen innerhalb der Eigenschaften einer Ressource?
 
 **Fehlt noch:**
 - Reservierungsmöglichkeit
 - Anzahl der Sitzplätze anzeigen
-- Bei Reservierung -> Anzahl der Sitzplätze aktualisieren
+- Bei Reservierung => Anzahl der Sitzplätze aktualisieren
 
 
 _Um Overhead zu vermeiden, werden nur abgefragte Daten/Suchergebnisse übersendet._
