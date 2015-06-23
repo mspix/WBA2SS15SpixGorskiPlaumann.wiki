@@ -11,6 +11,7 @@
 **Problemstellungen:**
 - Ressourcen miteinander verlinken => Referenzen in den JSON-Objekten nutzen, um nach Abruf des Objekts aus der Datenbank, das Objekt anderen Objekten zuordnen zu können.
 - Wie Queries behandeln bei Verschachtelungen innerhalb der Eigenschaften einer Ressource?
+- Queries eher weniger gut für Autocompletion in der Suche geeignet (Workaround: Mehrere GETs für jede Zeicheneingabe?)
 
 **Fehlt noch:**
 - Reservierungsmöglichkeit
