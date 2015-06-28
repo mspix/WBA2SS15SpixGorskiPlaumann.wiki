@@ -2,7 +2,7 @@
 Fokus Dienstnutzer-Perspektive
 
 **Use-case** Finden eines Kinos
-         **actor** Dienstnutzer(primary), Dienstanbieter
+       
 
 Fokus User-Perspektive
 
