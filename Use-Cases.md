@@ -1,5 +1,7 @@
 
+Fokus Dienstnutzer-Perspektive
 
+**Use-case** Finden eines Kinos
 
 
 Fokus User-Perspektive
