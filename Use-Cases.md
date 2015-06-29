@@ -5,7 +5,7 @@ Fokus Dienstnutzer-Perspektive
 |------------|-------------------|
 |**actor**|Dienstnutzer(primary),Dienstanbieter|
 |**precondition**|Dem Dienstnutzer muss der Port des Dienstanbieters bekannt sein und beide Skripte müssen auf dem Server laufen|
-|**mainflow**|Die Dienstnutzer nimmt die Suchparameter des Browsers entgegen und stellt daraufhin das Query zum Filtern der Suchergebnisse zusammen, welches dem Dienstanbieter übergeben werden soll. Dazu führt der Dienstnutzer eine get-Anfrage auf die Listenressource “/kinos” des Dienstanbieters aus und übergibt das Query via Request. Das Ergenis der Filterung wird dem Dienstnutzer als JSON übergeben. Der Dienstnutzer gibt es über ein ejs-Template aus, welches eine Seite dynamisch generiert und dem Browser zur Ansicht liefert.|
+|**mainflow**|Der Dienstnutzer nimmt die Suchparameter des Browsers entgegen und stellt daraufhin das Query zum Filtern der Suchergebnisse zusammen, welches dem Dienstanbieter übergeben werden soll. Dazu führt der Dienstnutzer eine get-Anfrage auf die Listenressource “/kinos” des Dienstanbieters aus und übergibt das Query via Request. Das Ergenis der Filterung wird dem Dienstnutzer als JSON übergeben. Der Dienstnutzer gibt es über ein ejs-Template aus, welches eine Seite dynamisch generiert und dem Browser zur Ansicht liefert.|
 |**postcondition**|-|
 |**exceptional flow**|Werden dem Dienstanbieter keine Parameter bei der Suchanfrage übergeben, wird eine Fehlermeldung generiert welche dem Client darauf hinweist seine Suchanfrage zu spezifizieren und dies im ejs-Template ausgegeben|
 |**postcondition**|-|
