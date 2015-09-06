@@ -38,6 +38,22 @@ Geben Sie dazu `http://localhost:1338` in die Adressleiste ein.
 
 6. Oberhalb der roten Anzeigefläche befindet sich das Menü. Beginnen Sie mit einem Menüpunkt Ihrer Wahl.
 
+## Menüpunkt Customer
+Auf der Customer-Seite lassen sich die bereits erwähnten Vorschläge erstellen.
+Die Such-Kategorien Kino, Film und Zeit lassen sich über die jeweiligen "Submit-Button" aktivieren. Die zuerst gewählte Such-Kategorie wird die höchste Priorität haben, bezüglich der Abhängigkeit der gefundenen Elemente. Jede weitere gewählte Suchkategorie wird ihre Ergebnisse anhand der bisherigen Suchergebnisse filtern, sodass der Anwender schnellstmöglich seinen Vorstellungen adäquate Ergebnisse erhält. Die Prioritäten werden durch Position und Farbintensität dargstellt. Je höher die Farbintensität, umso höher die Priorität. Links positioniert sich die höchste Prioriät und rechts die Niedrigste. Nach dem Aktivieren der ersten Suchkategorie werden die anderen Suchkategorien überblendet. Entscheiden Sie sich nun mit einem Klick für eines der gefundenen Ergebnisse. Die Überblendung wird verschwinden und Sie können eines der aus Ihrer Entscheidung resultierenden Ergebnisse auswählen oder Ihre Auswahl ändern. Die Reihenfolge Ihrer Klicks werden für die Prioriätenvergabe entscheidend sein. Um eine erste Auswahl zur Vorschlagserstellung zu erhalten, müssen mindestens zwei verschiedene Suchergebnisse gewählt sein. Die Information für das dritte Element der Vorschlagserstellung wird aus den vorherigen zwei ausgewählten Suchergebnissen gewonnen.
+
+Nach erneuter Betätigung eines Submit-Buttons, werden die Ergebnisse der jeweiligen Suchkategorie nach Priorität und Eingabe gefiltert. Bei den beiden höchsten Prioritäten erscheinen nach dem Betätigen des Submit-Buttons zwei oder eine Überbledung/en, je nach höhe der Priorität und der Anwender wird aufgefordert eines der neuen Suchergebnisse auszuwählen oder eine Änderung zu machen.
+
+Sind die Elemente für die Vorschlagserstellung gewählt, so müssen noch ein oder mehrere Spieltage ausgewählt werden.
+Danach lässt sich die Zeit im Format "hh-mm" angeben.
+
+Nun muss noch im Rahmen der Simulation angegeben werden, mit welchem Userprofil der Vorschlag erstellt werden soll.
+
+Nach Absenden wird eine neue Seite geladen, auf welcher der Vorschlag überprüft werden kann.
+
+Über die Auswahl eines Freundes und den Button "Mit Freunden teilen" kann nun mit Hilfe von Faye ein Freund benachrichtigt werden.
+
+Der "Freund" muss dazu unter dem Menüpunkt "User Profile" sein Profil aufgerufen haben.
 
 
 
