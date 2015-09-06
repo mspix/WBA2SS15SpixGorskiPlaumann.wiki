@@ -1,4 +1,4 @@
-## Cinefox Rest-Spezifikation (W.I.P.)
+## Cinefox Rest-Spezifikation
 
 **Identifizieren der Ressourcen**
 
@@ -26,23 +26,15 @@ Einzelne Ressourcen-Objekte sind anhand einer ID aus ihrer respektiven Listenres
 |  kinos/{id}  |  GET  | Bereitstellung des referenzierten Kinos | text/plain | application/json |
 |  kinos/{id}   |  PUT  | Aktualisieren eines Kinos in der Kinoliste | application/json | text/plain |
 |  kinos/{id}   |  DELETE  | Löschen eines Kinos aus der Kinoliste | application/json | text/plain |
-|  users      |  POST  | Anlegen eines Users (in der Listenresource) |  application/json  |  text/plain  |
-|  users      |  GET  | Bereitstellung aller Users (als Listenresource) |  text/plain  |  application/json  |
-|  users      |  PUT  | Nicht anwendbar | --- | --- |
-|  users      |  DELETE  | Nicht anwendbar | --- | --- |
-|  users/{id}  |  POST  | Nicht anwendbar | --- | --- |
-|  users/{id}   |  GET  | Bereitstellung des referenzierten Users | text/plain | application/json |
-|  users/{id}   |  PUT  | Aktualisieren eines Users in der Userliste | application/json | text/plain |
-|  users/{id}   |  DELETE  | Löschen eines Users aus der Userliste | application/json | text/plain |
-|  kinos/spielplaene      |  POST  | Anlegen eines Spielplans (in der Listenresource) |  application/json  |  text/plain  |
-|  kinos/spielplaene      |  GET  | Bereitstellung aller Spielpläne (als Listenresource) |  text/plain  |  application/json  |
-|  kinos/spielplaene      |  PUT  | Nicht anwendbar | --- | --- |
-|  kinos/spielplaene      |  DELETE  | Nicht anwendbar | --- | --- |
-|  kinos/spielplaene/{id}  |  POST  | Nicht anwendbar | --- | --- |
-|  kinos/spielplaene/{id}   |  GET  | Bereitstellung des referenzierten Spielplans | text/plain | application/json |
-|  kinos/spielplaene/{id}   |  PUT  | Aktualisieren eines Spielplans in der Spielplanliste | application/json | text/plain |
-|  kinos/spielplaene/{id}   |  DELETE  | Löschen eines Spielplans aus der Spielplanliste | application/json | text/plain |
+|  spielplaene      |  POST  | Anlegen eines Spielplans (in der Listenresource) |  application/json  |  text/plain  |
+|  spielplaene      |  GET  | Bereitstellung aller Spielpläne (als Listenresource) |  text/plain  |  application/json  |
+|  spielplaene      |  PUT  | Nicht anwendbar | --- | --- |
+|  spielplaene      |  DELETE  | Nicht anwendbar | --- | --- |
+|  spielplaene/{id}  |  POST  | Nicht anwendbar | --- | --- |
+|  spielplaene/{id}   |  GET  | Bereitstellung des referenzierten Spielplans | text/plain | application/json |
+|  spielplaene/{id}   |  PUT  | Aktualisieren eines Spielplans in der Spielplanliste | application/json | text/plain |
+|  spielplaene/{id}   |  DELETE  | Löschen eines Spielplans aus der Spielplanliste | application/json | text/plain |
 
-Queries auf die Listen-Ressourcen **users**, **kinos**, **filme** und **kinos/spielplaene** können auf jede Eigenschaft der enthaltenen JSON-Objekte der genannten Listen-Ressource versendet werden.
+Queries auf die Listen-Ressourcen **users**, **kinos**, **filme** und **spielplaene** können auf jede Eigenschaft der enthaltenen JSON-Objekte der genannten Listen-Ressource versendet werden.
 
 
